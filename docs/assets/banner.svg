@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7afcff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#b482ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ffd28a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a0f;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#12121a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg-grad)" rx="12"/>
+  <rect x="1" y="1" width="1198" height="298" rx="11" stroke="url(#grad1)" stroke-width="1" fill="none" opacity="0.3"/>
+  
+  <!-- Grid pattern -->
+  <g opacity="0.05" stroke="#7afcff">
+    <line x1="0" y1="50" x2="1200" y2="50" stroke-width="0.5"/>
+    <line x1="0" y1="100" x2="1200" y2="100" stroke-width="0.5"/>
+    <line x1="0" y1="150" x2="1200" y2="150" stroke-width="0.5"/>
+    <line x1="0" y1="200" x2="1200" y2="200" stroke-width="0.5"/>
+    <line x1="0" y1="250" x2="1200" y2="250" stroke-width="0.5"/>
+    <line x1="200" y1="0" x2="200" y2="300" stroke-width="0.5"/>
+    <line x1="400" y1="0" x2="400" y2="300" stroke-width="0.5"/>
+    <line x1="600" y1="0" x2="600" y2="300" stroke-width="0.5"/>
+    <line x1="800" y1="0" x2="800" y2="300" stroke-width="0.5"/>
+    <line x1="1000" y1="0" x2="1000" y2="300" stroke-width="0.5"/>
+  </g>
+
+  <!-- Decorative nodes -->
+  <circle cx="150" cy="80" r="4" fill="#7afcff" opacity="0.6"/>
+  <circle cx="300" cy="220" r="3" fill="#b482ff" opacity="0.5"/>
+  <circle cx="900" cy="90" r="5" fill="#ffd28a" opacity="0.4"/>
+  <circle cx="1050" cy="210" r="3" fill="#7afcff" opacity="0.5"/>
+  <line x1="150" y1="80" x2="300" y2="220" stroke="#7afcff" stroke-width="0.5" opacity="0.2"/>
+  <line x1="900" y1="90" x2="1050" y2="210" stroke="#ffd28a" stroke-width="0.5" opacity="0.2"/>
+
+  <!-- Logo icon -->
+  <g transform="translate(440, 90)">
+    <polygon points="40,0 80,20 80,60 40,80 0,60 0,20" fill="none" stroke="url(#grad1)" stroke-width="2"/>
+    <polygon points="40,10 70,25 70,55 40,70 10,55 10,25" fill="url(#grad1)" opacity="0.1"/>
+    <circle cx="40" cy="40" r="12" fill="none" stroke="#7afcff" stroke-width="1.5"/>
+    <circle cx="40" cy="40" r="4" fill="#7afcff"/>
+  </g>
+
+  <!-- Title -->
+  <text x="540" y="140" font-family="system-ui, -apple-system, sans-serif" font-size="48" font-weight="800" fill="url(#grad1)">SentinelX</text>
+  
+  <!-- Subtitle -->
+  <text x="540" y="175" font-family="system-ui, sans-serif" font-size="16" fill="#a1a1aa">Autonomous DeFi Intelligence Network</text>
+  
+  <!-- Tags -->
+  <text x="540" y="210" font-family="monospace" font-size="12" fill="#7afcff" opacity="0.8">10 Agents · 5 Chains · 20 Features · Powered by MiMo V2.5 Pro</text>
+
+  <!-- Animated pulse circles (static in SVG) -->
+  <circle cx="100" cy="150" r="30" fill="none" stroke="#7afcff" stroke-width="0.5" opacity="0.1"/>
+  <circle cx="100" cy="150" r="50" fill="none" stroke="#7afcff" stroke-width="0.3" opacity="0.05"/>
+  <circle cx="1100" cy="150" r="30" fill="none" stroke="#b482ff" stroke-width="0.5" opacity="0.1"/>
+  <circle cx="1100" cy="150" r="50" fill="none" stroke="#b482ff" stroke-width="0.3" opacity="0.05"/>
+</svg>

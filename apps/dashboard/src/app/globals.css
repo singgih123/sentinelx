@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { background: #0a0a0f; color: #e4e4e7; }
+.gradient-text {
+  background: linear-gradient(135deg, #7afcff 0%, #b482ff 50%, #ffd28a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.glass-card {
+  background: rgba(18, 18, 26, 0.8);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(122, 252, 255, 0.1);
+}
