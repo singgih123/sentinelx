@@ -15,7 +15,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue.svg)](https://www.typescriptlang.org/)
 [![Python](https://img.shields.io/badge/Python-3.11-green.svg)](https://python.org)
 
-[**Live Landing**](https://sentinelx.vercel.app) · [**Live Dashboard**](https://sentinelx-dashboard.vercel.app) · [**SDK Docs**](https://github.com/singgih123/sentinelx/tree/main/packages/sdk)
+[**Live Landing**](https://landing-sandy-iota-10.vercel.app) · [**Live Dashboard**](https://dashboard-psi-smoky-61.vercel.app) · [**SDK Docs**](https://github.com/singgih123/sentinelx/tree/main/packages/sdk)
 
 </div>
 
@@ -48,8 +48,8 @@ Every AI surface in SentinelX is powered by **MiMo V2.5 Pro**.
 
 | Surface | URL | Description |
 |---|---|---|
-| Landing | https://sentinelx.vercel.app | Marketing site with live AI terminal |
-| Dashboard | https://sentinelx-dashboard.vercel.app | Full operator console (20 features) |
+| Landing | https://landing-sandy-iota-10.vercel.app | Marketing site with live AI terminal |
+| Dashboard | https://dashboard-psi-smoky-61.vercel.app | Full operator console (20 features) |
 | Alpha Hunter | /alpha | MiMo scores trending tokens across 5 chains |
 | Risk Sentinel | /risk | Real-time threat detection & portfolio risk |
 | Yield Optimizer | /yield | Best risk-adjusted yields ranked by AI |

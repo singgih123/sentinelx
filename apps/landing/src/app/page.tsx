@@ -82,7 +82,7 @@ export default function Home() {
             <br />The entire DeFi stack, orchestrated by MiMo.
           </p>
           <div className="flex gap-4 justify-center">
-            <a href="https://sentinelx-dashboard.vercel.app" className="px-8 py-3 rounded-lg bg-sentinel-primary text-black font-semibold hover:shadow-[0_0_30px_rgba(122,252,255,0.3)] transition">
+            <a href="https://dashboard-psi-smoky-61.vercel.app" className="px-8 py-3 rounded-lg bg-sentinel-primary text-black font-semibold hover:shadow-[0_0_30px_rgba(122,252,255,0.3)] transition">
               Launch Dashboard
             </a>
             <a href="https://github.com/singgih123/sentinelx" className="px-8 py-3 rounded-lg glass-card text-sentinel-primary font-semibold hover:border-sentinel-primary/50 transition">
